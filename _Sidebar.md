@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](/PyTorchKorea/pytorchcore-kr/wiki)
 - [강의 자료](강의-자료)
   - [1회차 받아쓰기](1회차-받아쓰기)
   - [2회차 받아쓰기](2회차-받아쓰기)
